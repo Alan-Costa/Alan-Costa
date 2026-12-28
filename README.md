@@ -1,30 +1,23 @@
-### Hi I'm Alan Costa👋
+# Alan Costa
 
+**Software Developer** · Brasília, Brazil
 
-- ⚙ I’m currently working and learning: Java, SpringBoot, Angular and React
-- 💬 Ask me about web development and sports health care (Yes, you can ask)
-- ⚡ What amuses me: family, music, travel, food, anime
+I work with web development, using Java and Spring Boot on the back end and Angular and React on the front end. I also have an interest in sports health care.
 
+[LinkedIn](https://www.linkedin.com/in/alancostadev/) · [Email](mailto:soualancosta@gmail.com)
 
-##
+## Technologies
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Alan-Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-  <img align="center" alt="Alan-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg" />
-  <img align="center" alt="Alan-Spring" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" />
-  <img align="center" alt="Alan-Angular" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" />
-  <img align="center" alt="Alan-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" />
-  <img align="center" alt="Alan-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" />
-  <img align="center" alt="Alan-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" />
-  <img align="center" alt="Alan-Elixir" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/elixir/elixir-original.svg" />
-</div>
+| Area | Tools |
+| --- | --- |
+| Back end | Java, Spring Boot, Elixir |
+| Front end | TypeScript, Angular, React, HTML, CSS |
 
-##
+## Selected projects
 
-<div> 
-  <a href = "mailto:soualancosta@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/alancostadev" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
-  ![Snake animation](https://github.com/Alan-Costa/Alan-Costa/blob/output/github-contribution-grid-snake.svg)
- 
-</div>
+| Project | Description | Stack |
+| --- | --- | --- |
+| [car-rental](https://github.com/Alan-Costa/car-rental) | REST API for managing cars and clients | Java 17, Spring Boot, JPA, PostgreSQL |
+| [api-users-crud](https://github.com/Alan-Costa/api-users-crud) | Client CRUD API with pagination and exception handling | Java 17, Spring Boot, JPA, H2 |
+| [spring-bootcamp](https://github.com/Alan-Costa/spring-bootcamp) | Product and category API built during a Spring Boot bootcamp | Java 17, Spring Boot, JPA, PostgreSQL |
+| [semanaomnistack11](https://github.com/Alan-Costa/semanaomnistack11) | Be The Hero, a web app built during Semana OmniStack 11 | Node.js, React |
